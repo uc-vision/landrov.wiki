@@ -23,7 +23,7 @@ conda install numpy
 sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-ugly gstreamer1.0-plugins-good gstreamer1.0-plugins-bad libgfortran3 libdc1394-22-dev ffmpeg libavcodec-dev libavformat-dev libavutil-dev libgphoto2-dev libavresample-dev libv4l-dev libswscale-dev
 sudo apt install libglfw3-dev
 sudo apt install libusb-1.0-0-dev libgl1-mesa-dev 
-sudo apt install cmake htop vim
+sudo apt install cmake htop vim tmux
 ```
 
 ### compiling opencv for up board with gstreamer+ffmpeg to miniconda
