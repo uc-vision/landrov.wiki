@@ -13,5 +13,5 @@ The landrov has a wifi router (yellow box) on it. To connect just connect to the
 the folowing script [link](https://github.com/UCcsseProjects/landrov/blob/master/client_example.py) contains basic communication to the landrov.
 
 ### need help? report issues?
-Please open an issue in GitHub
+Please open an issue on GitHub [link](https://github.com/UCcsseProjects/landrov/issues)
 
