@@ -12,6 +12,9 @@ The landrov has a wifi router (yellow box) on it. To connect just connect to the
 ### example python script
 the folowing script [link](https://github.com/UCcsseProjects/landrov/blob/master/client_example.py) contains basic communication to the landrov.
 
+### Mobile Joystick Control
+[Mobile-Joystick-Control](Mobile-Joystick-Control)
+
 ### need help? report issues?
 Please open an issue on GitHub [link](https://github.com/UCcsseProjects/landrov/issues)
 
